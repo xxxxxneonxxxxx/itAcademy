@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru" id="top">
+  <head>
+    @@include('blocks/head.html', {"title": "Арт-пространство", "description": "LENNI ART — арт-пространство для музыки, встреч и новых впечатлений. Афиша мероприятий и блог."})
+  </head>
+  <body>
+    @@include('blocks/header.html', {"page": "home"})
+    <main class="main" id="main">
+      <section class="hero" aria-labelledby="hero-title">
+        <p class="hero__subtitle">Арт-пространство</p>
+        <h1 class="hero__title" id="hero-title">
+          <img class="hero__logo" src="assets/images/lenni.png" width="1340" height="257" alt="LENNI">
+        </h1>
+        <p class="hero__description">Для людей, горящих сердцем и делом<br>Место для настоящего</p>
+        <div class="hero__actions">
+          <p class="hero__action-text">Я хочу:</p>
+          <div class="hero__buttons">
+            <a class="button button--accent" href="event.html">Провести мероприятие</a>
+            <a class="button" href="event.html">Стать арендатором</a>
+          </div>
+        </div>
+      </section>
+      <section class="about container" id="about" aria-label="О нас">
+      </section>
+      <section class="blog container" aria-labelledby="blog-title">
+        <h2 class="section-title" id="blog-title">Блог</h2>
+        @@include('blocks/blog-listing.html')
+        <a class="blog__all" href="blog.html">Смотреть все</a>
+      </section>
+      <section class="contacts container" id="contacts" aria-label="Контакты">
+      </section>
+    </main>
+    @@include('blocks/footer.html')
+  </body>
+</html>

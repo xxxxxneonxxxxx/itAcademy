@@ -1,0 +1,48 @@
+{
+  "tool": "image_gen (built-in)",
+  "jobs": [
+    {
+      "source": "/Users/alex/itacadem/project/events/img/картинки.png",
+      "output": "картинки-hq.png",
+      "prompt": "Use case: identity-preserve. Asset type: existing website event poster, conservative restoration and super-resolution. Input image 1 is the ONLY edit target. Increase resolution and clarity of this exact Nirvana record-cover photo, targeting roughly 4x the original 406x434 pixel resolution. Preserve the exact original 406:434 aspect ratio and the full uncropped composition. Keep the near-black subtly textured background, the large pale NIRVANA lettering at exactly its original location and relative size, the tilted silver sticker in the top-right corner, its clipping at the right edge, all original text, and the same lighting and subdued monochrome color. Improve pixelated type edges, mild compression and blur without changing letterforms or redesigning the cover. Keep the sticker typography faithful to the input; do not invent new text or logos. Keep all borders and negative space. No added objects, no new marks, no watermark, no extra frame. Return only the enhanced version of this single image."
+    },
+    {
+      "source": "/Users/alex/itacadem/project/events/img/картинки-2.png",
+      "output": "картинки-2-hq.png",
+      "prompt": "Use case: identity-preserve. Asset type: existing website event podcast poster, conservative restoration and super-resolution. Input image 1 is the ONLY edit target. Increase resolution and clarity of this exact red-and-black typography poster, targeting roughly 4x the original 406x434 pixel resolution. Preserve the exact original 406:434 aspect ratio, full uncropped layout, red paper texture, black ink color, line spacing, all font letterforms, and the positions and lengths of both horizontal rules. The text must remain exactly 'STUFF' on the first line, 'YOU SHOULD' on the second, 'KNOW' on the third, and 'PODCAST' below the bottom rule. Sharpen existing letter edges and lines, remove low-resolution artifacts gently, preserve the natural paper texture instead of making the surface glossy or perfectly flat. No rearrangement, no added elements or letters, no new border, no watermark. Return only the enhanced version of this single image."
+    },
+    {
+      "source": "/Users/alex/itacadem/project/events/img/Sade.png",
+      "output": "Sade-hq.png",
+      "prompt": "Use case: identity-preserve. Asset type: existing website event portrait photo, conservative restoration and super-resolution. Input image 1 is the ONLY edit target. Enhance this exact black-and-white portrait of Sade, targeting roughly 4x the original 406x434 pixel resolution. Preserve the exact original 406:434 aspect ratio, full uncropped composition, subject identity, every facial proportion, eye shape and gaze, nose and lips, expression, hairline and flowing hair, earrings, clothing, background, and the original grayscale tonal balance and lighting. Gently reduce pixelation and compression artifacts; improve natural photographic clarity in eyes, eyelashes, hair and clothing while retaining realistic skin texture and fine analog grain. This is faithful restoration, not a new portrait: no beauty retouching, no face reshaping, no makeup changes, no invented facial details, no colorization, no background alteration, no crop, no added text or watermark. Return only the enhanced version of this single image."
+    }
+  ],
+  "retries": [
+    {
+      "key": "events_podcast_hq",
+      "file": "картинки-2-hq.png",
+      "path": "/Users/alex/itacadem/project/events/img/картинки-2.png",
+      "prompt": "Restore and upscale the attached image for a website. It is an existing red poster with black text and two horizontal rules. Preserve this exact design, crop, colors, texture, letter shapes, and all original words verbatim. Only increase image resolution and improve clarity of existing edges and remove pixelation. Keep the same 406:434 aspect ratio and complete composition, ideally about 4 times the original dimensions. This is faithful technical restoration of the supplied image; add no new content and change no wording."
+    },
+    {
+      "key": "events_sade_hq",
+      "file": "Sade-hq.png",
+      "path": "/Users/alex/itacadem/project/events/img/Sade.png",
+      "prompt": "Restore and upscale the attached existing black-and-white portrait photo for a website. Keep the exact same person, facial features, expression, framing, background, hair, clothing, grayscale colors and photographic character. Only improve the resolution and gently reduce pixelation. Preserve skin texture and all facial proportions without beautification or alteration. Keep the exact same 406:434 aspect ratio and full original crop, ideally about four times the original dimensions. Add no text, objects, or other content."
+    }
+  ],
+  "statuses": [
+    {
+      "key": "events_podcast_hq",
+      "file": "картинки-2-hq.png",
+      "status": "rejected",
+      "reason": "image generation failed: http 400 Bad Request: Some(\"{\\n  \\\"error\\\": {\\n    \\\"message\\\": \\\"Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID 40dab096-e0f6-4ea3-9bb5-96aa86981f67.\\\",\\n    \\\"type\\\": \\\"image_generation_user_error\\\",\\n    \\\"param\\\": null,\\n    \\\"code\\\": \\\"moderation_blocked\\\",\\n    \\\"moderation_details\\\": {\\n      \\\"moderation_stage\\\": \\\"output\\\",\\n      \\\"categories\\\": [\\n        \\\"other\\\"\\n      ]\\n    }\\n  }\\n}\")"
+    },
+    {
+      "key": "events_sade_hq",
+      "file": "Sade-hq.png",
+      "status": "rejected",
+      "reason": "image generation failed: http 400 Bad Request: Some(\"{\\n  \\\"error\\\": {\\n    \\\"message\\\": \\\"Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID 27ec8d71-ef67-44f9-ab6e-f09b0e6e7bc6.\\\",\\n    \\\"type\\\": \\\"image_generation_user_error\\\",\\n    \\\"param\\\": null,\\n    \\\"code\\\": \\\"moderation_blocked\\\",\\n    \\\"moderation_details\\\": {\\n      \\\"moderation_stage\\\": \\\"output\\\",\\n      \\\"categories\\\": [\\n        \\\"other\\\"\\n      ]\\n    }\\n  }\\n}\")"
+    }
+  ]
+}

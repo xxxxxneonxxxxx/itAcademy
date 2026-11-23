@@ -1,0 +1,32 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 52px;
+  padding: 14px 28px;
+  border: 1px solid @color-text;
+  color: @color-text;
+  background: transparent;
+  font-family: @font-body;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 22px;
+  text-align: center;
+  text-decoration: none;
+
+  &:hover {
+    color: @color-white;
+    background: @color-text;
+  }
+
+  &--accent {
+    border-color: @color-accent;
+    color: @color-white;
+    background: @color-accent;
+
+    &:hover {
+      border-color: @color-accent-hover;
+      background: @color-accent-hover;
+    }
+  }
+}

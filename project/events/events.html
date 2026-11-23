@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Музыкальные вечера, любимые альбомы и подкасты: ближайшие мероприятия арт-пространства.">
+    <title>Мероприятия</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:wght@500&amp;family=Open+Sans:wght@300;400;600;700&amp;display=swap">
+    <link rel="stylesheet" href="events-style.css">
+  </head>
+  <body>
+    <main class="main">
+        <section class="events container" aria-labelledby="events-title">
+            <h1 class="events__title" id="events-title">Мероприятия</h1>
+            <div class="events__list" id="events-list">
+                <article class="event">
+                    <img class="event__image" src="img/Narvana.png" width="406" height="434" alt="Обложка альбома Nirvana">
+                    <h2 class="event__title">Собираемся и слушаем альбом Nirvana. Nirvana</h2>
+                    <p class="event__description">Это третий альбом группы, выпущенный после смерти Курта Кобейна и первый, содержащий студийный материал.</p>
+                    <p class="event__date-text"><time datetime="2026-12-07T18:00">07.12.2026 | начало 18.00</time></p>
+                </article>
+                <article class="event">
+                    <img class="event__image" src="img/HowStuffWorks.png" width="406" height="434" alt="Красная обложка подкаста Stuff You Should Know">
+                    <h2 class="event__title">Есть тема, нужно обсудить с HowStuffWorks</h2>
+                    <p class="event__description">Один из самых популярных подкастов в мире. В нём авторы объясняют, как устроены разные вещи<span class="event__description-detail">: как делают игрушки или двигатель автомобиля</span>.</p>
+                    <p class="event__date-text"><time datetime="2026-12-14T18:30">14.12.2026 | начало 18.30</time></p>
+                </article>
+                <article class="event">
+                    <img class="event__image" src="img/Sade.png" width="406" height="434" alt="Чёрно-белый портрет Шаде">
+                    <h2 class="event__title">Вечер | The Best of Sade</h2>
+                    <p class="event__description">Музыка группы имеет эклектичный характер, сочетая в себе элементы музыки соул, джаза, ритм-блюза и фанка.</p>
+                    <p class="event__date-text"><time datetime="2026-12-16T20:00">16.12.2026 | начало 20.00</time></p>
+                </article>
+            </div>
+            <div class="events__actions" aria-hidden="true">
+                <span class="events__arrow events__arrow--previous">
+                    <svg class="events__arrow-icon" width="92" height="64" viewBox="0 0 92 64" fill="none" focusable="false">
+                        <path d="M53 10a30 30 0 1 0 0 44M87 32H27m8-8-8 8 8 8" />
+                    </svg>
+                </span>
+                <div class="pagination">
+                    <span class="pagination__item"></span>
+                    <span class="pagination__item"></span>
+                    <span class="pagination__item pagination__item--active"></span>
+                    <span class="pagination__item"></span>
+                    <span class="pagination__item"></span>
+                </div>
+                <span class="events__arrow events__arrow--next">
+                    <svg class="events__arrow-icon" width="92" height="64" viewBox="0 0 92 64" fill="none" focusable="false">
+                        <path d="M53 10a30 30 0 1 0 0 44M87 32H27m8-8-8 8 8 8" />
+                    </svg>
+                </span>
+            </div>
+            <aside class="events__aside">
+                <a class="events__aside-link" href="#events-list">Смотреть все</a>
+            </aside>
+        </section>
+    </main>
+  </body>
+</html>

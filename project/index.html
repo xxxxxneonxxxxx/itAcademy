@@ -6,20 +6,20 @@
     <link rel="stylesheet" href="styles.css">
   </head>
   <body>
-    <header class="header">
+    <header class="header container">
         <a class="logo" href="/">
-            <img class="logo__image" alt="Название компании"/>
+            <img class="logo__image" alt="Название компании" src ="img/logo.svg"/>
         </a>
-        <nav class="nav">
-            <a class="nav__link"></a>
-            <a class="nav__link"></a>
-            <a class="nav__link nav__link--active"></a>
-            <a class="nav__link"></a>
+        <nav class="header__nav">
+            <a class="header__nav-link" href="#">Мероприятия</a>
+            <a class="header__nav-link" href="#">Блог</a>
+            <a class="header__nav-link header__nav-link--active" href="#">О нас</a>
+            <a class="header__nav-link" href="#">Контакты</a>
         </nav>
-        <button class="button button--login"></button>
+        <button class="button button--login">Войти</button>
     </header>
     <main class="main">
-        <section class="hero">
+        <section class="hero container">
             <div class="hero__content">
                 <p class="hero__subtitle"></p>
 
@@ -40,7 +40,7 @@
             </div>
         </section>
 
-        <section class="about">
+        <section class="about container">
             <h2 class="about__title">О нас</h2>
 
             <article class="about__article">
@@ -73,7 +73,7 @@
             </aside>
         </section>
 
-        <section class="events">
+        <section class="events container">
             <h2 class="events__title"></h2>
 
             <article class="event">
@@ -93,7 +93,7 @@
             <article class="event">
                 <img class="event__image"/>
 
-                <h3 class="event__title"></h3> 
+                <h3 class="event__title"></h3>
 
                 <p class="event__description"></p>
 
@@ -107,7 +107,7 @@
             <article class="event">
                 <img class="event__image"/>
 
-                <h3 class="event__title"></h3> 
+                <h3 class="event__title"></h3>
 
                 <p class="event__description"></p>
 
@@ -141,7 +141,7 @@
             </aside>
         </section>
 
-        <section class="blog">
+        <section class="blog container">
             <h2 class="blog__title"></h2>
 
             <article class="post">
@@ -194,7 +194,7 @@
             </aside>
         </section>
 
-        <section class="contacts">
+        <section class="contacts container">
             <h2 class="contacts__title">Contacts</h2>
 
             <div class="contacts__content">
@@ -240,21 +240,20 @@
                     </article>
                 </div>
 
-                <img class="contacts__map" alt="map"/> <!-- не сильно понятно нужно ли будет ставить кнопки приблежения и удаления
-                или они уже будут на апи карты -->
+                <img class="contacts__map" alt="map"/>
             </div>
         </section>
 
     </main>
     
-    <p class="slogan"></p>
+    <p class="slogan container"></p>
 
-    <div class="divider"> <!-- 2 полоски которые разделюят main и footer -->
+    <div class="divider container">
         <div class="divider__line"></div>
         <div class="divider__line"></div>
     </div>
 
-    <footer class="footer">
+    <footer class="footer container">
         <div class="footer__content">
             <a class="footer__link"></a>
             <a class="footer__link"></a>
@@ -291,7 +290,7 @@
                 <div class="footer__form-checkbox">
                     <input type="checkbox"/>
                     <label class="footer__form-text"></label>
-                </div>    
+                </div>
             </form>
         </div>
 

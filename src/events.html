@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="ru" id="top">
+  <head>
+    @@include('blocks/head.html', {"title": "Мероприятия", "description": "Музыкальные вечера, любимые альбомы и подкасты: ближайшие мероприятия арт-пространства LENNI ART."})
+  </head>
+  <body>
+    @@include('blocks/header.html', {"page": "events"})
+    <main class="main" id="main">
+      <section class="events container" aria-labelledby="events-title">
+        <h1 class="section-title" id="events-title">Мероприятия</h1>
+        <h2 class="visually-hidden">Ближайшие мероприятия</h2>
+        @@include('blocks/events-listing.html')
+      </section>
+    </main>
+    @@include('blocks/footer.html')
+  </body>
+</html>

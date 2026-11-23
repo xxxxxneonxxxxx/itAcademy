@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ru" id="top">
+  <head>
+    @@include('blocks/head.html', {"title": "Бронирование — схема сетки", "description": "Учебная схема расположения полей бронирования мероприятия в LENNI ART."})
+  </head>
+  <body>
+    @@include('blocks/header.html', {"page": "event"})
+    <main class="main booking-page container" id="main">
+      <h1 class="booking-page__title" id="booking-title">Бронирование</h1>
+      <section class="booking" aria-labelledby="booking-title">
+        <div class="booking__block booking__format">Формат мероприятия</div>
+        <div class="booking__block booking__visitors">Количество посетителей</div>
+        <div class="booking__block booking__date">Дата проведения</div>
+        <h2 class="booking__contacts">Контактные данные</h2>
+        <div class="booking__block booking__name">Имя</div>
+        <div class="booking__block booking__surname">Фамилия</div>
+        <div class="booking__block booking__phone">Телефон</div>
+        <div class="booking__block booking__email">Email</div>
+        <div class="booking__block booking__wishes">Пожелания</div>
+        <div class="booking__block booking__agreement">Согласие с условиями</div>
+        <div class="booking__block booking__submit">Кнопка «Отправить»</div>
+        <div class="booking__block booking__close">Кнопка «Закрыть»</div>
+      </section>
+    </main>
+    @@include('blocks/footer.html')
+  </body>
+</html>

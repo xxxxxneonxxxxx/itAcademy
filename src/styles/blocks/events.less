@@ -1,0 +1,128 @@
+.events {
+  display: flex;
+  flex-direction: column;
+  padding-top: 64px;
+  padding-bottom: 70px;
+
+  > .section-title {
+    margin-bottom: 150px;
+  }
+
+  &__list {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 60px;
+    width: 100%;
+  }
+
+  @media (max-width: @screen-desktop) {
+    padding-top: 68px;
+
+    > .section-title {
+      margin-bottom: 130px;
+    }
+
+    &__list {
+      gap: 40px;
+    }
+  }
+
+  @media (max-width: @screen-tablet) {
+    padding-top: 45px;
+    padding-bottom: 50px;
+
+    > .section-title {
+      margin-bottom: 80px;
+    }
+
+    &__list {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 50px 30px;
+    }
+  }
+
+  @media (max-width: @screen-mobile) {
+    padding-top: 28px;
+    padding-bottom: 40px;
+
+    > .section-title {
+      margin-bottom: 50px;
+    }
+
+    &__list {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 44px;
+    }
+  }
+}
+
+.event {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  scroll-margin-top: 30px;
+
+  &__image {
+    flex-shrink: 0;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 406 / 434;
+    object-fit: cover;
+  }
+
+  &__title {
+    min-height: 66px;
+    margin: 24px 0 15px;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 33px;
+
+    a {
+      text-decoration: none;
+
+      &:hover {
+        color: @color-accent;
+        text-decoration: underline;
+      }
+    }
+  }
+
+  &__description {
+    margin: 0 0 16px;
+    font-size: 16px;
+    line-height: 22px;
+  }
+
+  &__date-text {
+    margin: auto 0 0;
+    font-size: 14px;
+    font-weight: 300;
+    line-height: 19px;
+  }
+
+  @media (max-width: @screen-desktop) {
+    &__title {
+      margin-top: 20px;
+      margin-bottom: 8px;
+    }
+
+    &__description {
+      margin-bottom: 12px;
+    }
+  }
+
+  @media (max-width: @screen-tablet) {
+    &__title {
+      min-height: 44px;
+      margin-bottom: 16px;
+      font-size: 18px;
+      line-height: 26px;
+    }
+
+    &__description {
+      margin-bottom: 12px;
+      font-size: 14px;
+      line-height: 21px;
+    }
+  }
+}

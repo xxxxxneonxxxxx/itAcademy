@@ -1,0 +1,132 @@
+.header {
+  flex-shrink: 0;
+  background: fade(#dedede, 70%);
+
+  &__container {
+    display: grid;
+    grid-template-columns: 202px minmax(0, 1fr) 202px;
+    grid-template-areas: "logo nav action";
+    align-items: center;
+    gap: 30px;
+    min-height: 147px;
+  }
+
+  &__logo {
+    grid-area: logo;
+    justify-self: start;
+  }
+
+  &__logo-image {
+    width: 202px;
+    height: 147px;
+  }
+
+  &__nav {
+    grid-area: nav;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+  }
+
+  &__nav-link {
+    padding: 8px 0;
+    font-size: 18px;
+    font-weight: 600;
+    text-decoration: none;
+    white-space: nowrap;
+
+    &[aria-current],
+    &:hover {
+      color: @color-accent;
+    }
+  }
+
+  &__action {
+    grid-area: action;
+    justify-self: end;
+    min-width: 131px;
+    padding-right: 40px;
+    padding-left: 40px;
+  }
+
+  @media (max-width: @screen-desktop) {
+    &__container {
+      grid-template-columns: 153px minmax(0, 1fr) 153px;
+      min-height: 111px;
+    }
+
+    &__logo-image {
+      width: 153px;
+      height: 111px;
+    }
+
+    &__nav {
+      gap: 30px;
+    }
+
+    &__nav-link {
+      font-size: 16px;
+    }
+  }
+
+  @media (max-width: @screen-tablet) {
+    &__container {
+      gap: 20px;
+    }
+
+    &__nav {
+      gap: 20px;
+    }
+
+    &__nav-link {
+      font-size: 14px;
+    }
+
+    &__action {
+      min-width: 100px;
+      min-height: 44px;
+      padding: 10px 20px;
+      font-size: 14px;
+    }
+  }
+
+  @media (max-width: 767px) {
+    &__container {
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      grid-template-areas:
+        "logo action"
+        "nav nav";
+      gap: 16px 24px;
+      padding-bottom: 20px;
+    }
+
+    &__nav {
+      flex-wrap: wrap;
+      gap: 12px 30px;
+    }
+  }
+
+  @media (max-width: @screen-mobile) {
+    &__logo-image {
+      width: 110px;
+      height: 80px;
+    }
+
+    &__nav {
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    &__nav-link {
+      font-size: 14px;
+    }
+
+    &__action {
+      min-width: 0;
+      min-height: 44px;
+      padding: 10px 20px;
+      font-size: 14px;
+    }
+  }
+}

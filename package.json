@@ -1,0 +1,24 @@
+{
+  "name": "lenni-art-study-project",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Учебный проект LENNI ART: HTML-шаблоны, Less и сборка Gulp",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "gulp",
+    "dev": "gulp",
+    "build": "gulp build",
+    "clean": "gulp clean"
+  },
+  "devDependencies": {
+    "browser-sync": "^3.0.4",
+    "gulp": "^5.0.1",
+    "gulp-cli": "^3.1.0",
+    "gulp-file-include": "^2.3.0",
+    "gulp-less": "^5.0.0",
+    "less": "^4.2.2"
+  }
+}

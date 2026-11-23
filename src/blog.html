@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="ru" id="top">
+  <head>
+    @@include('blocks/head.html', {"title": "Блог", "description": "Блог LENNI ART: фотосессия в Театре драмы, выставка VR в Томске и Rocking radio."})
+  </head>
+  <body>
+    @@include('blocks/header.html', {"page": "blog"})
+    <main class="main" id="main">
+      <section class="blog container" aria-labelledby="blog-title">
+        <h1 class="section-title" id="blog-title">Блог</h1>
+        <h2 class="visually-hidden">Последние статьи</h2>
+        @@include('blocks/blog-listing.html')
+      </section>
+    </main>
+    @@include('blocks/footer.html')
+  </body>
+</html>

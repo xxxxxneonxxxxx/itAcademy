@@ -1,0 +1,19 @@
+.container-layout() {
+  width: calc(100% - 80px);
+  max-width: @container-width;
+  margin-right: auto;
+  margin-left: auto;
+
+  @media (max-width: @screen-tablet) {
+    width: calc(100% - 60px);
+  }
+
+  @media (max-width: @screen-mobile) {
+    width: calc(100% - 40px);
+  }
+}
+
+.focus-ring() {
+  outline: 2px solid @color-accent-hover;
+  outline-offset: 4px;
+}

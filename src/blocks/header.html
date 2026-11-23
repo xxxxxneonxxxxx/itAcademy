@@ -1,0 +1,15 @@
+<a class="skip-link" href="#main">Перейти к содержимому</a>
+<header class="header">
+  <div class="header__container container">
+  <a class="header__logo" href="index.html" aria-label="LENNI ART — главная">
+    <img class="header__logo-image" src="assets/images/logo.svg" width="202" height="147" alt="LENNI ART">
+  </a>
+  <nav class="header__nav" aria-label="Основная навигация">
+    <a class="header__nav-link" href="events.html" @@if (page === 'events') {aria-current="page"}>Мероприятия</a>
+    <a class="header__nav-link" href="blog.html" @@if (page === 'blog') {aria-current="page"}>Блог</a>
+    <a class="header__nav-link" href="index.html#about" @@if (page === 'home') {aria-current="page"}>О нас</a>
+    <a class="header__nav-link" href="index.html#contacts">Контакты</a>
+  </nav>
+  <button class="button header__action" type="button">Войти</button>
+  </div>
+</header>
