@@ -1,0 +1,94 @@
+<section class="event-pp" id="event-pp" role="dialog" aria-labelledby="event-pp-title">
+  <a class="event-pp__backdrop" href="#main" aria-label="Закрыть форму"></a>
+  <div class="event-pp__content">
+    <h2 class="event-pp__title" id="event-pp-title">Заполните форму<br>и мы подберём площадку</h2>
+    <a class="event-pp__close" href="#main" aria-label="Закрыть форму">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" stroke="currentColor" stroke-width="2"/></svg>
+    </a>
+    <form class="event-form">
+      <fieldset class="event-form__format">
+        <legend>Формат мероприятия:</legend>
+        <label class="choice choice--radio">
+          <input class="choice__input" type="radio" name="format" value="workshop">
+          <span class="choice__mark" aria-hidden="true"></span>
+          <span>Мастер-класс/семинар</span>
+        </label>
+        <label class="choice choice--radio">
+          <input class="choice__input" type="radio" name="format" value="concert" checked>
+          <span class="choice__mark" aria-hidden="true"></span>
+          <span>Концерт/выступление</span>
+        </label>
+        <label class="choice choice--radio">
+          <input class="choice__input" type="radio" name="format" value="exhibition">
+          <span class="choice__mark" aria-hidden="true"></span>
+          <span>Выставка/показ</span>
+        </label>
+        <label class="choice choice--radio">
+          <input class="choice__input" type="radio" name="format" value="other">
+          <span class="choice__mark" aria-hidden="true"></span>
+          <span>Другое</span>
+        </label>
+      </fieldset>
+      <label class="field event-form__visitors">
+        <span class="field__title">Планируемое количество посетителей:</span>
+        <select class="field__input" name="visitors">
+          <option value="20">до 20 человек</option>
+          <option value="100">от 20 до 100 человек</option>
+          <option value="500">от 100 до 500 человек</option>
+          <option value="more">более 500 человек</option>
+        </select>
+      </label>
+      <fieldset class="event-form__date">
+        <legend>Дата проведения:</legend>
+        <div class="event-form__date-fields">
+          <label class="field">
+            <span class="visually-hidden">День</span>
+            <input class="field__input" type="number" name="day" min="1" max="31" placeholder="ДД" aria-label="День проведения">
+          </label>
+          <label class="field">
+            <span class="visually-hidden">Месяц</span>
+            <input class="field__input" type="number" name="month" min="1" max="12" placeholder="ММ" aria-label="Месяц проведения">
+          </label>
+          <label class="field">
+            <span class="visually-hidden">Год</span>
+            <input class="field__input" type="number" name="year" min="2026" max="2100" placeholder="ГГГГ" aria-label="Год проведения">
+          </label>
+        </div>
+      </fieldset>
+      <fieldset class="event-form__contacts">
+        <legend>Контактные данные:</legend>
+        <div class="event-form__contact-fields">
+          <label class="field">
+            <span>Имя*</span>
+            <input class="field__input" type="text" name="name" placeholder="Имя" autocomplete="given-name" required>
+          </label>
+          <label class="field">
+            <span>Фамилия*</span>
+            <input class="field__input" type="text" name="surname" placeholder="Фамилия" autocomplete="family-name" required>
+          </label>
+          <label class="field">
+            <span>Телефон*</span>
+            <input class="field__input" type="tel" name="phone" placeholder="+7 (___) ___ __ __" autocomplete="tel" required>
+          </label>
+          <label class="field">
+            <span>Email*</span>
+            <input class="field__input" type="email" name="email" placeholder="Email" autocomplete="email" required>
+          </label>
+        </div>
+      </fieldset>
+      <label class="field event-form__wishes">
+        <span class="field__title">Есть пожелания? Напишите нам:</span>
+        <textarea class="field__input field__input--textarea" name="wishes" rows="5"></textarea>
+      </label>
+      <label class="choice event-form__agreement">
+        <input class="choice__input" type="checkbox" name="agreement" required checked>
+        <span class="choice__mark" aria-hidden="true"></span>
+        <span>Я соглашаюсь с пользовательским соглашением и политикой использования персональных данных</span>
+      </label>
+      <div class="event-form__actions">
+        <button class="button" type="button">Отправить</button>
+        <a class="event-form__cancel" href="#main">Закрыть</a>
+      </div>
+    </form>
+  </div>
+</section>

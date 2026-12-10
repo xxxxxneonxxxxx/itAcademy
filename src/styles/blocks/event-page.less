@@ -1,0 +1,119 @@
+.event-page {
+  padding-top: 40px;
+  padding-bottom: 130px;
+
+  &__breadcrumbs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+    margin: 0 0 50px;
+    font-size: 14px;
+    line-height: 20px;
+
+    a {
+      text-decoration: none;
+
+      &:hover {
+        color: @color-accent;
+      }
+    }
+  }
+
+  &__title {
+    margin: 0 0 80px;
+    font-family: @font-heading;
+    font-size: 70px;
+    font-weight: 500;
+    line-height: 1.25;
+    text-align: center;
+  }
+
+  &__hero {
+    display: grid;
+    grid-template-columns: 1fr 520px 1fr;
+    align-items: center;
+    gap: 45px;
+    max-width: 1000px;
+    margin: 0 auto 80px;
+  }
+
+  &__image {
+    width: 520px;
+    height: 520px;
+    object-fit: cover;
+  }
+
+  &__info {
+    width: max-content;
+    max-width: 100%;
+    padding: 10px 0;
+    border-top: 1px solid @color-text;
+    border-bottom: 1px solid @color-text;
+    font-family: @font-heading;
+    font-size: 16px;
+    line-height: 26px;
+    text-transform: uppercase;
+
+    &--date {
+      justify-self: end;
+    }
+
+    time {
+      font-size: 30px;
+      white-space: nowrap;
+    }
+
+    p {
+      margin: 0;
+      white-space: nowrap;
+    }
+
+    span {
+      margin-left: 8px;
+      font-size: 16px;
+    }
+  }
+}
+
+.content {
+  max-width: 870px;
+  margin-bottom: 80px;
+  font-size: 16px;
+  line-height: 22px;
+
+  h2 {
+    margin: 0 0 24px;
+    font-size: 18px;
+    line-height: 25px;
+  }
+
+  h2:not(:first-child) {
+    margin-top: 70px;
+  }
+
+  p {
+    margin: 0 0 20px;
+  }
+
+  ul,
+  ol {
+    margin: 0;
+    padding-left: 23px;
+  }
+
+  li {
+    padding-left: 2px;
+
+    & + li {
+      margin-top: 10px;
+    }
+  }
+
+  ul li::marker {
+    color: @color-accent;
+  }
+
+  ol {
+    margin-top: 50px;
+  }
+}

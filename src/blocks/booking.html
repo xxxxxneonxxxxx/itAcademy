@@ -1,0 +1,189 @@
+<form class="booking" aria-labelledby="booking-title">
+  <fieldset class="booking__select">
+    <legend id="booking-title">Забронировать столик</legend>
+    <label class="choice booking__choice booking__choice--premium">
+      <input class="choice__input" id="table-1" type="checkbox" name="tables" value="1" checked>
+      <span class="choice__mark" aria-hidden="true"></span>
+      <span>1 стол</span>
+    </label>
+    <label class="choice booking__choice">
+      <input class="choice__input" id="table-2" type="checkbox" name="tables" value="2">
+      <span class="choice__mark" aria-hidden="true"></span>
+      <span>2 стол</span>
+    </label>
+    <label class="choice booking__choice">
+      <input class="choice__input" id="table-3" type="checkbox" name="tables" value="3">
+      <span class="choice__mark" aria-hidden="true"></span>
+      <span>3 стол</span>
+    </label>
+    <label class="choice booking__choice booking__choice--premium">
+      <input class="choice__input" id="table-4" type="checkbox" name="tables" value="4">
+      <span class="choice__mark" aria-hidden="true"></span>
+      <span>4 стол</span>
+    </label>
+    <label class="choice booking__choice">
+      <input class="choice__input" id="table-5" type="checkbox" name="tables" value="5" disabled>
+      <span class="choice__mark" aria-hidden="true"></span>
+      <span>5 стол<span class="visually-hidden"> — забронирован</span></span>
+    </label>
+    <label class="choice booking__choice">
+      <input class="choice__input" id="table-6" type="checkbox" name="tables" value="6">
+      <span class="choice__mark" aria-hidden="true"></span>
+      <span>6 стол</span>
+    </label>
+    <label class="choice booking__choice booking__choice--premium">
+      <input class="choice__input" id="table-7" type="checkbox" name="tables" value="7" checked>
+      <span class="choice__mark" aria-hidden="true"></span>
+      <span>7 стол</span>
+    </label>
+    <label class="choice booking__choice booking__choice--premium">
+      <input class="choice__input" id="table-8" type="checkbox" name="tables" value="8">
+      <span class="choice__mark" aria-hidden="true"></span>
+      <span>8 стол</span>
+    </label>
+    <label class="choice booking__choice booking__choice--premium">
+      <input class="choice__input" id="table-9" type="checkbox" name="tables" value="9">
+      <span class="choice__mark" aria-hidden="true"></span>
+      <span>9 стол</span>
+    </label>
+    <label class="choice booking__choice">
+      <input class="choice__input" id="table-10" type="checkbox" name="tables" value="10" checked>
+      <span class="choice__mark" aria-hidden="true"></span>
+      <span>10 стол</span>
+    </label>
+    <label class="choice booking__choice">
+      <input class="choice__input" id="table-11" type="checkbox" name="tables" value="11">
+      <span class="choice__mark" aria-hidden="true"></span>
+      <span>11 стол</span>
+    </label>
+  </fieldset>
+  <svg class="booking__plan" width="780" height="470" viewBox="0 0 780 470" role="img" aria-labelledby="booking-plan-title">
+    <title id="booking-plan-title">Схема зала: сцена, танцпол и столы с 1 по 11. Стол 5 забронирован.</title>
+    <rect class="booking__stage" x="310" y="0" width="160" height="34"/>
+    <text class="booking__stage-text" x="390" y="23">Сцена</text>
+    <g transform="translate(0 65)">
+      <circle class="booking__dancefloor" cx="390" cy="85" r="70"/>
+      <text class="booking__dancefloor-text" x="390" y="90">Танцпол</text>
+      <g class="booking__table booking__table--1 booking__table--premium">
+        <rect x="510" y="36" width="80" height="36"/>
+        <circle cx="530" cy="17" r="11"/>
+        <circle cx="570" cy="17" r="11"/>
+        <circle cx="610" cy="54" r="11"/>
+        <circle cx="530" cy="91" r="11"/>
+        <circle cx="570" cy="91" r="11"/>
+        <text x="550" y="56">1</text>
+      </g>
+      <g class="booking__table booking__table--2">
+        <rect x="710" y="8" width="40" height="92"/>
+        <circle cx="695" cy="20" r="11"/>
+        <circle cx="695" cy="51" r="11"/>
+        <circle cx="695" cy="82" r="11"/>
+        <circle cx="765" cy="20" r="11"/>
+        <circle cx="765" cy="51" r="11"/>
+        <circle cx="765" cy="82" r="11"/>
+        <circle cx="730" cy="120" r="11"/>
+        <text x="730" y="57">2</text>
+      </g>
+      <g class="booking__table booking__table--3">
+        <rect x="710" y="218" width="40" height="92"/>
+        <circle cx="695" cy="230" r="11"/>
+        <circle cx="695" cy="261" r="11"/>
+        <circle cx="695" cy="292" r="11"/>
+        <circle cx="765" cy="230" r="11"/>
+        <circle cx="765" cy="261" r="11"/>
+        <circle cx="765" cy="292" r="11"/>
+        <circle cx="730" cy="330" r="11"/>
+        <text x="730" y="267">3</text>
+      </g>
+      <g class="booking__table booking__table--4 booking__table--premium">
+        <rect x="510" y="220" width="80" height="36"/>
+        <circle cx="530" cy="201" r="11"/>
+        <circle cx="570" cy="201" r="11"/>
+        <circle cx="610" cy="238" r="11"/>
+        <circle cx="530" cy="275" r="11"/>
+        <circle cx="570" cy="275" r="11"/>
+        <text x="550" y="240">4</text>
+      </g>
+      <g class="booking__table booking__table--5 booking__table--occupied">
+        <rect x="500" y="280" width="40" height="92"/>
+        <circle cx="485" cy="292" r="11"/>
+        <circle cx="485" cy="323" r="11"/>
+        <circle cx="485" cy="354" r="11"/>
+        <circle cx="555" cy="292" r="11"/>
+        <circle cx="555" cy="323" r="11"/>
+        <circle cx="555" cy="354" r="11"/>
+        <circle cx="520" cy="392" r="11"/>
+        <text x="520" y="329">5</text>
+      </g>
+      <g class="booking__table booking__table--6">
+        <rect x="280" y="280" width="40" height="92"/>
+        <circle cx="265" cy="292" r="11"/>
+        <circle cx="265" cy="323" r="11"/>
+        <circle cx="265" cy="354" r="11"/>
+        <circle cx="335" cy="292" r="11"/>
+        <circle cx="335" cy="323" r="11"/>
+        <circle cx="335" cy="354" r="11"/>
+        <circle cx="300" cy="392" r="11"/>
+        <text x="300" y="329">6</text>
+      </g>
+      <g class="booking__table booking__table--7 booking__table--premium">
+        <rect x="295" y="220" width="80" height="36"/>
+        <circle cx="278" cy="238" r="11"/>
+        <circle cx="315" cy="201" r="11"/>
+        <circle cx="355" cy="201" r="11"/>
+        <circle cx="392" cy="238" r="11"/>
+        <circle cx="315" cy="275" r="11"/>
+        <circle cx="355" cy="275" r="11"/>
+        <text x="335" y="240">7</text>
+      </g>
+      <g class="booking__table booking__table--8 booking__table--premium">
+        <rect x="185" y="220" width="60" height="36"/>
+        <circle cx="215" cy="201" r="11"/>
+        <circle cx="168" cy="238" r="11"/>
+        <circle cx="215" cy="275" r="11"/>
+        <text x="215" y="240">8</text>
+      </g>
+      <g class="booking__table booking__table--9 booking__table--premium">
+        <rect x="220" y="36" width="60" height="36"/>
+        <circle cx="250" cy="17" r="11"/>
+        <circle cx="203" cy="54" r="11"/>
+        <circle cx="250" cy="91" r="11"/>
+        <text x="250" y="56">9</text>
+      </g>
+      <g class="booking__table booking__table--10">
+        <path d="M15 65h90V0h30v92H15z"/>
+        <circle cx="27" cy="46" r="11"/>
+        <circle cx="57" cy="46" r="11"/>
+        <circle cx="87" cy="46" r="11"/>
+        <circle cx="86" cy="15" r="11"/>
+        <text x="117" y="79">10</text>
+      </g>
+      <g class="booking__table booking__table--11">
+        <rect x="30" y="218" width="40" height="92"/>
+        <circle cx="15" cy="230" r="11"/>
+        <circle cx="15" cy="261" r="11"/>
+        <circle cx="15" cy="292" r="11"/>
+        <circle cx="85" cy="230" r="11"/>
+        <circle cx="85" cy="261" r="11"/>
+        <circle cx="85" cy="292" r="11"/>
+        <circle cx="50" cy="330" r="11"/>
+        <text x="50" y="267">11</text>
+      </g>
+    </g>
+  </svg>
+  <section class="booking__tickets" aria-labelledby="tickets-title">
+    <h2 id="tickets-title">Ваши пригласительные билеты</h2>
+    <p class="booking__ticket"><span>9 шт. | 1400 ₽</span><strong>12 600 ₽</strong></p>
+    <p class="booking__ticket"><span>4 шт. | 1250 ₽</span><strong>5000 ₽</strong></p>
+    <p class="booking__total">Сумма <span>17 600 ₽</span></p>
+    <button class="button button--accent" type="button">Купить билеты</button>
+  </section>
+  <section class="booking__legend" aria-labelledby="legend-title">
+    <h2 id="legend-title">Стоимость пригласительного билета</h2>
+    <p><span class="booking__price-mark booking__price-mark--premium" aria-hidden="true"></span>1400 ₽ | 1 персона</p>
+    <p><span class="booking__price-mark" aria-hidden="true"></span>1250 ₽ | 1 персона</p>
+    <h3>Примечание</h3>
+    <p><span class="booking__available-mark" aria-hidden="true"></span>доступные места</p>
+    <p><span class="booking__occupied-mark" aria-hidden="true"></span>забронировано</p>
+  </section>
+</form>

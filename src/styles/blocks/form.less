@@ -1,0 +1,107 @@
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+  font-size: 16px;
+  line-height: 22px;
+
+  &__title {
+    margin-bottom: 8px;
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 25px;
+  }
+
+  &__input {
+    width: 100%;
+    min-width: 0;
+    height: 55px;
+    padding: 15px 20px;
+    border: 1px solid transparent;
+    border-radius: 4px;
+    color: @color-text;
+    background: @color-white;
+    font: inherit;
+
+    &:focus-visible {
+      .focus-ring();
+    }
+
+    &--textarea {
+      height: 150px;
+      resize: vertical;
+    }
+  }
+}
+
+.choice {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  min-width: 0;
+  font-size: 16px;
+  line-height: 24px;
+  cursor: pointer;
+
+  &__input {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    opacity: 0;
+  }
+
+  &__mark {
+    position: relative;
+    flex-shrink: 0;
+    width: 24px;
+    height: 24px;
+    border: 1px solid currentColor;
+  }
+
+  &__input:focus-visible + &__mark {
+    .focus-ring();
+  }
+
+  &__input:checked + &__mark {
+    background: currentColor;
+
+    &::after {
+      content: "";
+      position: absolute;
+      top: 4px;
+      left: 8px;
+      width: 6px;
+      height: 11px;
+      border-right: 2px solid @color-white;
+      border-bottom: 2px solid @color-white;
+      transform: rotate(45deg);
+    }
+  }
+
+  &__input:disabled ~ span {
+    color: @color-border;
+    cursor: default;
+  }
+
+  &--radio {
+    .choice__mark {
+      border-radius: 50%;
+    }
+
+    .choice__input:checked + .choice__mark {
+      background: transparent;
+
+      &::after {
+        inset: 4px;
+        width: auto;
+        height: auto;
+        border: 0;
+        border-radius: 50%;
+        background: currentColor;
+        transform: none;
+      }
+    }
+  }
+}

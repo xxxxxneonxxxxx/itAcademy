@@ -1,0 +1,168 @@
+.event-pp {
+  position: fixed;
+  z-index: 100;
+  inset: 0;
+  display: none;
+  align-items: flex-start;
+  padding: 90px 40px 40px;
+  overflow-y: auto;
+  background: fade(@color-text, 60%);
+  backdrop-filter: blur(15px);
+
+  &:target {
+    display: flex;
+  }
+
+  &__backdrop {
+    position: fixed;
+    inset: 0;
+  }
+
+  &__content {
+    position: relative;
+    width: 1214px;
+    max-width: 100%;
+    margin: auto;
+    padding: 140px 170px 40px;
+    background: @color-background url("../assets/images/noise.svg");
+  }
+
+  &__title {
+    position: absolute;
+    top: -40px;
+    left: 90px;
+    width: 595px;
+    max-width: calc(100% - 180px);
+    margin: 0;
+    padding: 10px 85px;
+    color: @color-white;
+    background: @color-text;
+    font-family: @font-heading;
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 30px;
+    text-transform: uppercase;
+  }
+
+  &__close {
+    position: absolute;
+    top: -30px;
+    right: -30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    color: @color-white;
+    background: @color-text;
+
+    &:hover {
+      background: @color-accent;
+    }
+  }
+}
+
+.event-form {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-areas:
+    "format visitors"
+    "format date"
+    "contacts contacts"
+    "wishes wishes"
+    "agreement agreement"
+    "actions actions";
+  gap: 30px 60px;
+
+  fieldset {
+    min-width: 0;
+    margin: 0;
+    padding: 0;
+    border: 0;
+  }
+
+  legend {
+    margin-bottom: 20px;
+    padding: 0;
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 25px;
+  }
+
+  &__format {
+    grid-area: format;
+
+    .choice + .choice {
+      margin-top: 20px;
+    }
+  }
+
+  &__visitors {
+    grid-area: visitors;
+  }
+
+  &__date {
+    grid-area: date;
+  }
+
+  &__date-fields {
+    display: grid;
+    grid-template-columns: 55px 55px 110px;
+    gap: 15px;
+
+    input {
+      padding-right: 5px;
+      padding-left: 5px;
+      text-align: center;
+      appearance: textfield;
+
+      &::-webkit-inner-spin-button,
+      &::-webkit-outer-spin-button {
+        appearance: none;
+      }
+    }
+  }
+
+  &__contacts {
+    grid-area: contacts;
+    margin-top: 20px !important;
+  }
+
+  &__contact-fields {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px 60px;
+  }
+
+  &__wishes {
+    grid-area: wishes;
+    margin-top: 20px;
+  }
+
+  &__agreement {
+    grid-area: agreement;
+    font-size: 14px;
+    line-height: 20px;
+  }
+
+  &__actions {
+    grid-area: actions;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: center;
+    gap: 60px;
+    margin-top: 10px;
+  }
+
+  &__cancel {
+    justify-self: center;
+    padding: 12px;
+    font-size: 16px;
+    font-weight: 600;
+
+    &:hover {
+      color: @color-accent;
+    }
+  }
+}
