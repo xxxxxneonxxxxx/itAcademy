@@ -57,11 +57,11 @@
       <span>11 стол</span>
     </label>
   </fieldset>
-  <svg class="booking__plan" width="780" height="470" viewBox="0 0 780 470" role="img" aria-labelledby="booking-plan-title">
+  <div class="booking__plan">
+    <div class="booking__scene">Сцена</div>
+    <svg class="booking__scheme" width="780" height="405" viewBox="0 0 780 405" role="img" aria-labelledby="booking-plan-title">
     <title id="booking-plan-title">Схема зала: сцена, танцпол и столы с 1 по 11. Стол 5 забронирован.</title>
-    <rect class="booking__stage" x="310" y="0" width="160" height="34"/>
-    <text class="booking__stage-text" x="390" y="23">Сцена</text>
-    <g transform="translate(0 65)">
+    <g>
       <circle class="booking__dancefloor" cx="390" cy="85" r="70"/>
       <text class="booking__dancefloor-text" x="390" y="90">Танцпол</text>
       <g class="booking__table booking__table--1 booking__table--premium">
@@ -129,8 +129,6 @@
       <g class="booking__table booking__table--7 booking__table--premium">
         <rect x="295" y="220" width="80" height="36"/>
         <circle cx="278" cy="238" r="11"/>
-        <circle cx="315" cy="201" r="11"/>
-        <circle cx="355" cy="201" r="11"/>
         <circle cx="392" cy="238" r="11"/>
         <circle cx="315" cy="275" r="11"/>
         <circle cx="355" cy="275" r="11"/>
@@ -170,7 +168,8 @@
         <text x="50" y="267">11</text>
       </g>
     </g>
-  </svg>
+    </svg>
+  </div>
   <section class="booking__tickets" aria-labelledby="tickets-title">
     <h2 id="tickets-title">Ваши пригласительные билеты</h2>
     <p class="booking__ticket"><span>9 шт. | 1400 ₽</span><strong>12 600 ₽</strong></p>

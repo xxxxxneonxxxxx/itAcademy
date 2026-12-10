@@ -12,4 +12,10 @@
 @container-width: 1334px;
 @screen-desktop: 1439px;
 @screen-tablet: 1023px;
+@screen-small-tablet: 767px;
 @screen-mobile: 599px;
+
+@media-desktop: ~"(max-width: @{screen-desktop})";
+@media-tablet: ~"(max-width: @{screen-tablet})";
+@media-small-tablet: ~"(max-width: @{screen-small-tablet})";
+@media-mobile: ~"(max-width: @{screen-mobile})";

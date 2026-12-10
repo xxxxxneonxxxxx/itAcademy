@@ -61,6 +61,61 @@
       background: @color-accent;
     }
   }
+
+  @media @media-desktop {
+    &__content {
+      padding: 120px 60px 40px;
+    }
+
+    &__title {
+      left: 60px;
+      padding-right: 40px;
+      padding-left: 40px;
+    }
+  }
+
+  @media @media-tablet {
+    &__content {
+      padding: 110px 40px 40px;
+    }
+
+    &__title {
+      left: 14px;
+      width: 466px;
+      max-width: calc(100% - 60px);
+      padding: 10px 20px;
+    }
+  }
+
+  @media @media-mobile {
+    padding: 80px 20px 30px;
+
+    &__content {
+      padding: 90px 20px 30px;
+    }
+
+    &__title {
+      top: -30px;
+      left: 14px;
+      width: 225px;
+      max-width: calc(100% - 40px);
+      padding: 8px 14px;
+      font-size: 16px;
+      line-height: 22px;
+    }
+
+    &__close {
+      top: -20px;
+      right: -10px;
+      width: 40px;
+      height: 40px;
+
+      svg {
+        width: 18px;
+        height: 18px;
+      }
+    }
+  }
 }
 
 .event-form {
@@ -126,7 +181,6 @@
 
   &__contacts {
     grid-area: contacts;
-    margin-top: 20px !important;
   }
 
   &__contact-fields {
@@ -165,4 +219,76 @@
       color: @color-accent;
     }
   }
+
+  @media @media-tablet {
+    column-gap: 30px;
+
+    &__contact-fields,
+    &__actions {
+      column-gap: 30px;
+    }
+
+    .field__title,
+    legend {
+      font-size: 16px;
+      line-height: 22px;
+    }
+  }
+
+  @media @media-mobile {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas:
+      "format"
+      "visitors"
+      "date"
+      "contacts"
+      "wishes"
+      "agreement"
+      "actions";
+    gap: 35px;
+
+    .choice,
+    .field {
+      font-size: 14px;
+      line-height: 22px;
+    }
+
+    &__format .choice + .choice {
+      margin-top: 15px;
+    }
+
+    &__date-fields {
+      grid-template-columns: 55px 55px minmax(0, 1fr);
+      gap: 10px;
+      max-width: 280px;
+    }
+
+    &__contact-fields {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 25px;
+    }
+
+    &__wishes {
+      margin-top: 0;
+    }
+
+    .field__input--textarea {
+      height: 280px;
+    }
+
+    &__agreement {
+      font-size: 12px;
+      line-height: 18px;
+    }
+
+    &__actions {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 15px;
+      margin-top: 0;
+    }
+  }
+}
+
+html:has(.event-pp:target) {
+  overflow: hidden;
 }

@@ -36,20 +36,28 @@
   &__plan {
     grid-area: plan;
     width: 100%;
-    height: auto;
-    overflow: visible;
+    max-width: 780px;
+    justify-self: end;
     color: @color-text;
     font-family: @font-body;
   }
 
-  &__stage {
-    fill: @color-text;
+  &__scene {
+    width: 160px;
+    margin: 0 auto 40px;
+    padding: 8px 10px;
+    color: @color-white;
+    background: @color-text;
+    font-size: 16px;
+    line-height: 22px;
+    text-align: center;
   }
 
-  &__stage-text {
-    fill: @color-white;
-    font-size: 16px;
-    text-anchor: middle;
+  &__scheme {
+    display: block;
+    width: 100%;
+    height: auto;
+    overflow: visible;
   }
 
   &__dancefloor {
@@ -208,5 +216,94 @@
     height: 24px;
     border-radius: 50%;
     background: @color-border;
+  }
+
+  @media @media-desktop {
+    grid-template-columns: 340px minmax(0, 1fr);
+    column-gap: 40px;
+  }
+
+  @media @media-tablet {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-areas:
+      "plan plan"
+      "select legend"
+      "select tickets";
+    gap: 60px 30px;
+
+    &__plan {
+      justify-self: center;
+    }
+
+    &__scene {
+      width: 128px;
+      font-size: 14px;
+    }
+
+    &__legend h2,
+    &__tickets h2 {
+      font-size: 16px;
+      line-height: 22px;
+    }
+
+    &__ticket {
+      gap: 10px;
+      font-size: 14px;
+    }
+
+    &__total {
+      gap: 20px;
+      font-size: 18px;
+    }
+  }
+
+  @media @media-mobile {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas:
+      "plan"
+      "legend"
+      "select"
+      "tickets";
+    gap: 40px;
+
+    &__scene {
+      margin-bottom: 25px;
+      padding: 4px 10px;
+      font-size: 12px;
+      line-height: 18px;
+    }
+
+    &__select legend {
+      max-width: 160px;
+      margin-bottom: 20px;
+      font-size: 16px;
+      line-height: 22px;
+    }
+
+    &__legend {
+      justify-self: start;
+      text-align: left;
+
+      h2 {
+        max-width: 240px;
+      }
+
+      h3 {
+        margin-top: 25px;
+      }
+
+      p {
+        justify-content: flex-start;
+        font-size: 12px;
+      }
+    }
+
+    &__tickets .button {
+      margin-top: 25px;
+    }
+
+    &__total {
+      font-size: 16px;
+    }
   }
 }
