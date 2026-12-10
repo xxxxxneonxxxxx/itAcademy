@@ -3,7 +3,9 @@
   <input class="header__toggle" id="menu-toggle" type="checkbox" aria-label="Открыть или закрыть меню">
   <div class="header__container container">
     <a class="header__logo" href="index.html" aria-label="LENNI ART — главная">
-      <img class="header__logo-image" src="assets/images/logo.svg" width="202" height="147" alt="LENNI ART">
+      <svg class="header__logo-image" width="202" height="147" aria-hidden="true" focusable="false">
+        <use href="assets/images/sprite.svg#logo"/>
+      </svg>
     </a>
     <nav class="header__nav" aria-label="Основная навигация">
       <a class="header__nav-link" href="events.html" @@if (page === 'events') {aria-current="page"}>Мероприятия</a>
@@ -14,17 +16,16 @@
     <button class="button header__action" type="button" aria-label="Войти">
       <span class="header__action-text">Войти</span>
       <svg class="header__user" width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-        <circle cx="12" cy="7" r="4" stroke="currentColor" stroke-width="1.5"/>
-        <path d="M4 22v-3a8 8 0 0 1 16 0v3" stroke="currentColor" stroke-width="1.5"/>
+        <use href="assets/images/sprite.svg#user"/>
       </svg>
     </button>
     <label class="header__menu-button" for="menu-toggle">
       <span class="visually-hidden">Меню</span>
       <svg class="header__menu-icon header__menu-icon--open" width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-        <path d="M3 5h18M3 12h18M3 19h18" stroke="currentColor" stroke-width="1.5"/>
+        <use href="assets/images/sprite.svg#menu"/>
       </svg>
       <svg class="header__menu-icon header__menu-icon--close" width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-        <path d="m6 6 12 12M18 6 6 18" stroke="currentColor" stroke-width="1.5"/>
+        <use href="assets/images/sprite.svg#close"/>
       </svg>
     </label>
   </div>

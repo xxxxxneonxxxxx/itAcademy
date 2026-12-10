@@ -1,32 +1,35 @@
 [
   {
     "id": "nirvana",
-    "image": "Narvana.png",
+    "image": "Narvana-406.jpg",
     "imageAlt": "Обложка альбома Nirvana",
     "title": "Собираемся и слушаем альбом Nirvana. Nirvana",
     "description": "Это третий альбом группы, выпущенный после смерти Курта Кобейна и первый, содержащий студийный материал.",
     "datetime": "2026-12-07T18:00",
     "date": "07.12.2026",
-    "time": "18.00"
+    "time": "18.00",
+    "imageSmall": "Narvana-280.jpg"
   },
   {
     "id": "podcasts",
-    "image": "HowStuffWorks.png",
+    "image": "HowStuffWorks-406.jpg",
     "imageAlt": "Красная обложка подкаста Stuff You Should Know",
     "title": "Есть тема, нужно обсудить с HowStuffWorks",
     "description": "Один из самых популярных подкастов в мире. В нём авторы объясняют, как устроены разные вещи.",
     "datetime": "2026-12-14T18:30",
     "date": "14.12.2026",
-    "time": "18.30"
+    "time": "18.30",
+    "imageSmall": "HowStuffWorks-280.jpg"
   },
   {
     "id": "sade",
-    "image": "Sade.png",
+    "image": "Sade-406.jpg",
     "imageAlt": "Чёрно-белый портрет Шаде",
     "title": "Вечер | The Best of Sade",
     "description": "Музыка группы имеет эклектичный характер, сочетая в себе элементы музыки соул, джаза, ритм-блюза и фанка.",
     "datetime": "2026-12-16T20:00",
     "date": "16.12.2026",
-    "time": "20.00"
+    "time": "20.00",
+    "imageSmall": "Sade-280.jpg"
   }
 ]
